@@ -1008,7 +1008,7 @@ dialog::backdrop{background:rgba(5,8,22,.75);backdrop-filter:blur(4px)}
     } else if(!state.user){
       el.innerHTML = '<button class="btn gold" type="button" data-signup>Sign up to get Full Access</button><span class="muted" style="font-size:.85rem">Create your free account first, then upgrade here.</span>';
     } else {
-      el.innerHTML = '<button class="btn gold" type="button" data-buy>Get Full Access · '+esc(priceNow())+'</button><span class="muted" style="font-size:.85rem">One payment, good through '+esc(ends)+'. Secure checkout by Stripe.</span>'
+      el.innerHTML = '<button class="btn gold" type="button" data-buy>Get Full Access · '+esc(priceNow())+'</button><span class="muted" style="font-size:.85rem">One payment, good through '+esc(ends)+'. Secure checkout by Stripe. <a href="/about#full-access" target="_blank" rel="noopener">7-day refunds</a>.</span>'
         + '<button type="button" class="linkish" data-promo-toggle style="font-size:.85rem">Have a promo code?</button>'
         + '<div class="promo-row" id="promoRow" hidden><input class="input" id="promoCode" maxlength="24" autocomplete="off" placeholder="PROMO CODE" aria-label="Promo code"></div>';
     }
